@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>World Cup 2026 Prediction Pool</title>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>body { margin: 0; }</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel" data-presets="react">
+const APPDATA = {"rules": {"outcome": 3.0, "teamAbonus": 1.0, "teamBbonus": 1.0, "exactBonus": 2.0, "champion_actual": null, "champion_pts": 5.0, "runnerup_actual": null, "runnerup_pts": 3.0, "goldenboot_actual": null, "goldenboot_pts": 3.0}, "participants": [{"id": 1, "name": "Shankar Dahal", "champion": "France", "runnerup": "Spain", "goldenboot": "Lamine Yamal", "notes": null}, {"id": 2, "name": "Deepak Sharma", "champion": "Spain", "runnerup": "France", "goldenboot": "Mbappe", "notes": null}, {"id": 3, "name": "Govinda Adhikari", "champion": "France", "runnerup": "Argentina", "goldenboot": "Mbappe", "notes": "Nayako palo kahile aaune?"}, {"id": 4, "name": "Manish Lohani", "champion": "France", "runnerup": "Brazil", "goldenboot": "Mbappe", "notes": "Maile ta hawa pick gareko"}, {"id": 5, "name": "Pradeep Gautam", "champion": "Argentina", "runnerup": "Spain", "goldenboot": "Messi", "notes": "Argentina all the way"}, {"id": 6, "name": "Prajit Shrestha", "champion": "Argentina", "runnerup": "England", "goldenboot": "Mbappe", "notes": "lets defend our championship"}, {"id": 7, "name": "Satish Wagle", "champion": "France", "runnerup": "Spain", "goldenboot": "Mbappe", "notes": "Too talented to lose twice in a row.\ud83d\ude4c"}, {"id": 8, "name": "Shankar Kshetri", "champion": "France", "runnerup": "Spain", "goldenboot": "Mbappe", "notes": "Maan ta Brazil le jitos vanne ho tara France le lanxa. "}, {"id": 9, "name": "Ravi Dhungana", "champion": "France", "runnerup": "Spain", "goldenboot": "Mbappe", "notes": null}, {"id": 10, "name": "Surya Thapa", "champion": "Brazil", "runnerup": "France", "goldenboot": "Mbappe", "notes": "Yo patak Brazil lai dine kura xa hai "}, {"id": 11, "name": "Uttam Bhurtel", "champion": "Spain", "runnerup": "France", "goldenboot": "Mbappe", "notes": null}, {"id": 13, "name": "Dipendra Wagle", "champion": "Spain", "runnerup": "France", "goldenboot": "Mbappe", "notes": null}], "matches": [{"match": 1, "date": "2026-06-11", "time": "3pm ET", "teamA": "Mexico", "teamB": "South Africa", "stage": "Group Stage", "group": "Group A", "venue": "Estadio Azteca", "city": "Mexico City, Mexico", "actualA": 2.0, "actualB": 0.0, "predictions": [{"pid": 1, "a": 3.0, "b": 1.0}, {"pid": 2, "a": 3.0, "b": 0.0}, {"pid": 3, "a": 3.0, "b": 1.0}, {"pid": 4, "a": 3.0, "b": 2.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 2, "date": "2026-06-11", "time": "10pm ET", "teamA": "South Korea", "teamB": "Czechia", "stage": "Group Stage", "group": "Group A", "venue": "Estadio Akron", "city": "Guadalajara, Mexico", "actualA": 2.0, "actualB": 1.0, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 2.0, "b": 1.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 0.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 7, "date": "2026-06-12", "time": "3pm ET", "teamA": "Canada", "teamB": "Bosnia and Herzegovina", "stage": "Group Stage", "group": "Group B", "venue": "BMO Field", "city": "Toronto, Canada", "actualA": 1.0, "actualB": 1.0, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 19, "date": "2026-06-12", "time": "9pm ET", "teamA": "USA", "teamB": "Paraguay", "stage": "Group Stage", "group": "Group D", "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": 4.0, "actualB": 1.0, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 1.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 20, "date": "2026-06-13", "time": "Midnight ET", "teamA": "Australia", "teamB": "Turkiye", "stage": "Group Stage", "group": "Group D", "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 2.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 8, "date": "2026-06-13", "time": "3pm ET", "teamA": "Qatar", "teamB": "Switzerland", "stage": "Group Stage", "group": "Group B", "venue": "Levi\u2019s Stadium", "city": "San Francisco Bay Area, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 0.0, "b": 2.0}, {"pid": 3, "a": 0.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 0.0, "b": 2.0}, {"pid": 7, "a": 0.0, "b": 3.0}, {"pid": 8, "a": 0.0, "b": 1.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 13, "date": "2026-06-13", "time": "6pm ET", "teamA": "Brazil", "teamB": "Morocco", "stage": "Group Stage", "group": "Group C", "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 1.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 14, "date": "2026-06-13", "time": "9pm ET", "teamA": "Haiti", "teamB": "Scotland", "stage": "Group Stage", "group": "Group C", "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 2.0}, {"pid": 2, "a": 0.0, "b": 2.0}, {"pid": 3, "a": 0.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 1.0}, {"pid": 5, "a": 0.0, "b": 2.0}, {"pid": 6, "a": 0.0, "b": 2.0}, {"pid": 7, "a": 0.0, "b": 1.0}, {"pid": 8, "a": 2.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 25, "date": "2026-06-14", "time": "1pm ET", "teamA": "Germany", "teamB": "Curacao", "stage": "Group Stage", "group": "Group E", "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 4.0, "b": 0.0}, {"pid": 2, "a": 4.0, "b": 0.0}, {"pid": 3, "a": 4.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 3.0, "b": 0.0}, {"pid": 6, "a": 3.0, "b": 0.0}, {"pid": 7, "a": 4.0, "b": 0.0}, {"pid": 8, "a": 5.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 4.0, "b": 0.0}, {"pid": 13, "a": 4.0, "b": 0.0}]}, {"match": 31, "date": "2026-06-14", "time": "4pm ET", "teamA": "Netherlands", "teamB": "Japan", "stage": "Group Stage", "group": "Group F", "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 2.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 2.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 1.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 26, "date": "2026-06-14", "time": "7pm ET", "teamA": "Ivory Coast", "teamB": "Ecuador", "stage": "Group Stage", "group": "Group E", "venue": "Lincoln Financial Field", "city": "Philadelphia, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 0.0, "b": 0.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 32, "date": "2026-06-14", "time": "10pm ET", "teamA": "Sweden", "teamB": "Tunisia", "stage": "Group Stage", "group": "Group F", "venue": "Estadio BBVA", "city": "Monterrey, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 0.0}, {"pid": 4, "a": 1.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 0.0}]}, {"match": 43, "date": "2026-06-15", "time": "12pm ET", "teamA": "Spain", "teamB": "Cape Verde", "stage": "Group Stage", "group": "Group H", "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 0.0}, {"pid": 2, "a": 5.0, "b": 0.0}, {"pid": 3, "a": 4.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 5.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 4.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 4.0, "b": 0.0}, {"pid": 13, "a": 3.0, "b": 0.0}]}, {"match": 38, "date": "2026-06-15", "time": "3pm ET", "teamA": "Belgium", "teamB": "Egypt", "stage": "Group Stage", "group": "Group G", "venue": "Lumen Field", "city": "Seattle, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 1.0}, {"pid": 8, "a": 3.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 44, "date": "2026-06-15", "time": "6pm ET", "teamA": "Saudi Arabia", "teamB": "Uruguay", "stage": "Group Stage", "group": "Group H", "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 0.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 0.0, "b": 1.0}, {"pid": 8, "a": 0.0, "b": 1.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 37, "date": "2026-06-15", "time": "9pm ET", "teamA": "Iran", "teamB": "New Zealand", "stage": "Group Stage", "group": "Group G", "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 0.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 56, "date": "2026-06-16", "time": "Midnight ET", "teamA": "Austria", "teamB": "Jordan", "stage": "Group Stage", "group": "Group J", "venue": "Levi\u2019s Stadium", "city": "San Francisco Bay Area, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 4.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 1.0, "b": 0.0}]}, {"match": 49, "date": "2026-06-16", "time": "3pm ET", "teamA": "France", "teamB": "Senegal", "stage": "Group Stage", "group": "Group I", "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 3.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 1.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 3.0, "b": 1.0}]}, {"match": 50, "date": "2026-06-16", "time": "6pm ET", "teamA": "Iraq", "teamB": "Norway", "stage": "Group Stage", "group": "Group I", "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 0.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 0.0, "b": 2.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 4.0, "b": 0.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 3.0}]}, {"match": 55, "date": "2026-06-16", "time": "9pm ET", "teamA": "Argentina", "teamB": "Algeria", "stage": "Group Stage", "group": "Group J", "venue": "Arrowhead Stadium", "city": "Kansas City, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 3.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 3.0, "b": 2.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 61, "date": "2026-06-17", "time": "1pm ET", "teamA": "Portugal", "teamB": "Democratic Republic of Congo", "stage": "Group Stage", "group": "Group K", "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 0.0}, {"pid": 2, "a": 3.0, "b": 1.0}, {"pid": 3, "a": 3.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 67, "date": "2026-06-17", "time": "4pm ET", "teamA": "England", "teamB": "Croatia", "stage": "Group Stage", "group": "Group L", "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 3.0, "b": 1.0}]}, {"match": 68, "date": "2026-06-17", "time": "7pm ET", "teamA": "Ghana", "teamB": "Panama", "stage": "Group Stage", "group": "Group L", "venue": "BMO Field", "city": "Toronto, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 0.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 0.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 62, "date": "2026-06-17", "time": "10pm ET", "teamA": "Uzbekistan", "teamB": "Colombia", "stage": "Group Stage", "group": "Group K", "venue": "Estadio Azteca", "city": "Mexico City, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 0.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 2.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 0.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 1.0, "b": 0.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 3, "date": "2026-06-18", "time": "12pm ET", "teamA": "Czechia", "teamB": "South Africa", "stage": "Group Stage", "group": "Group A", "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 1.0, "b": 1.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 9, "date": "2026-06-18", "time": "3pm ET", "teamA": "Switzerland", "teamB": "Bosnia and Herzegovina", "stage": "Group Stage", "group": "Group B", "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 3.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 10, "date": "2026-06-18", "time": "6pm ET", "teamA": "Canada", "teamB": "Qatar", "stage": "Group Stage", "group": "Group B", "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 3.0, "b": 0.0}]}, {"match": 4, "date": "2026-06-18", "time": "9pm ET", "teamA": "Mexico", "teamB": "South Korea", "stage": "Group Stage", "group": "Group A", "venue": "Estadio Akron", "city": "Guadalajara, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 2.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 22, "date": "2026-06-19", "time": "Midnight ET", "teamA": "Turkiye", "teamB": "Paraguay", "stage": "Group Stage", "group": "Group D", "venue": "Levi\u2019s Stadium", "city": "San Francisco Bay Area, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 3.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 1.0, "b": 0.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 21, "date": "2026-06-19", "time": "3pm ET", "teamA": "USA", "teamB": "Australia", "stage": "Group Stage", "group": "Group D", "venue": "Lumen Field", "city": "Seattle, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 2.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 15, "date": "2026-06-19", "time": "6pm ET", "teamA": "Scotland", "teamB": "Morocco", "stage": "Group Stage", "group": "Group C", "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 2.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 1.0}, {"pid": 11, "a": 0.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 16, "date": "2026-06-19", "time": "9pm ET", "teamA": "Brazil", "teamB": "Haiti", "stage": "Group Stage", "group": "Group C", "venue": "Lincoln Financial Field", "city": "Philadelphia, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 0.0}, {"pid": 2, "a": 5.0, "b": 0.0}, {"pid": 3, "a": 4.0, "b": 0.0}, {"pid": 4, "a": 3.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 4.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 4.0, "b": 1.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 3.0, "b": 0.0}, {"pid": 11, "a": 4.0, "b": 0.0}, {"pid": 13, "a": 4.0, "b": 0.0}]}, {"match": 34, "date": "2026-06-20", "time": "Midnight ET", "teamA": "Tunisia", "teamB": "Japan", "stage": "Group Stage", "group": "Group F", "venue": "Estadio BBVA", "city": "Monterrey, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 0.0, "b": 1.0}, {"pid": 3, "a": 0.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 2.0}, {"pid": 5, "a": 0.0, "b": 2.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 0.0, "b": 1.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 33, "date": "2026-06-20", "time": "1pm ET", "teamA": "Netherlands", "teamB": "Sweden", "stage": "Group Stage", "group": "Group F", "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 27, "date": "2026-06-20", "time": "4pm ET", "teamA": "Germany", "teamB": "Ivory Coast", "stage": "Group Stage", "group": "Group E", "venue": "BMO Field", "city": "Toronto, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 1.0}, {"pid": 2, "a": 3.0, "b": 1.0}, {"pid": 3, "a": 3.0, "b": 1.0}, {"pid": 4, "a": 3.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 28, "date": "2026-06-20", "time": "8pm ET", "teamA": "Ecuador", "teamB": "Curacao", "stage": "Group Stage", "group": "Group E", "venue": "Arrowhead Stadium", "city": "Kansas City, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 3.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 1.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 3.0, "b": 1.0}]}, {"match": 45, "date": "2026-06-21", "time": "12pm ET", "teamA": "Spain", "teamB": "Saudi Arabia", "stage": "Group Stage", "group": "Group H", "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 0.0}, {"pid": 2, "a": 3.0, "b": 1.0}, {"pid": 3, "a": 3.0, "b": 0.0}, {"pid": 4, "a": 4.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 3.0, "b": 0.0}]}, {"match": 39, "date": "2026-06-21", "time": "3pm ET", "teamA": "Belgium", "teamB": "Iran", "stage": "Group Stage", "group": "Group G", "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 1.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 2.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 46, "date": "2026-06-21", "time": "6pm ET", "teamA": "Uruguay", "teamB": "Cape Verde", "stage": "Group Stage", "group": "Group H", "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 3.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 1.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 2.0, "b": 0.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 40, "date": "2026-06-21", "time": "9pm ET", "teamA": "New Zealand", "teamB": "Egypt", "stage": "Group Stage", "group": "Group G", "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 0.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 2.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 1.0}]}, {"match": 57, "date": "2026-06-22", "time": "1pm ET", "teamA": "Argentina", "teamB": "Austria", "stage": "Group Stage", "group": "Group J", "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 1.0}, {"pid": 2, "a": 3.0, "b": 0.0}, {"pid": 3, "a": 3.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 4.0, "b": 0.0}, {"pid": 6, "a": 1.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 1.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 51, "date": "2026-06-22", "time": "5pm ET", "teamA": "France", "teamB": "Iraq", "stage": "Group Stage", "group": "Group I", "venue": "Lincoln Financial Field", "city": "Philadelphia, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 0.0}, {"pid": 2, "a": 4.0, "b": 1.0}, {"pid": 3, "a": 3.0, "b": 0.0}, {"pid": 4, "a": 3.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 4.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 4.0, "b": 1.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 4.0, "b": 1.0}]}, {"match": 52, "date": "2026-06-22", "time": "8pm ET", "teamA": "Norway", "teamB": "Senegal", "stage": "Group Stage", "group": "Group I", "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 0.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 2.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 58, "date": "2026-06-22", "time": "11pm ET", "teamA": "Jordan", "teamB": "Algeria", "stage": "Group Stage", "group": "Group J", "venue": "Levi\u2019s Stadium", "city": "San Francisco Bay Area, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 0.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 1.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 0.0}, {"pid": 11, "a": 0.0, "b": 1.0}, {"pid": 13, "a": 0.0, "b": 1.0}]}, {"match": 63, "date": "2026-06-23", "time": "1pm ET", "teamA": "Portugal", "teamB": "Uzbekistan", "stage": "Group Stage", "group": "Group K", "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 3.0, "b": 0.0}, {"pid": 2, "a": 4.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 1.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 69, "date": "2026-06-23", "time": "4pm ET", "teamA": "England", "teamB": "Ghana", "stage": "Group Stage", "group": "Group L", "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 3.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 3.0, "b": 0.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 3.0, "b": 1.0}]}, {"match": 70, "date": "2026-06-23", "time": "7pm ET", "teamA": "Panama", "teamB": "Croatia", "stage": "Group Stage", "group": "Group L", "venue": "BMO Field", "city": "Toronto, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 0.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 1.0}, {"pid": 5, "a": 0.0, "b": 2.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 0.0, "b": 1.0}]}, {"match": 64, "date": "2026-06-23", "time": "10pm ET", "teamA": "Colombia", "teamB": "Democratic Republic of Congo", "stage": "Group Stage", "group": "Group K", "venue": "Estadio Akron", "city": "Guadalajara, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 11, "date": "2026-06-24", "time": "3pm ET", "teamA": "Switzerland", "teamB": "Canada", "stage": "Group Stage", "group": "Group B", "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 1.0}, {"pid": 5, "a": 3.0, "b": 2.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 1.0, "b": 1.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 12, "date": "2026-06-24", "time": "3pm ET", "teamA": "Bosnia and Herzegovina", "teamB": "Qatar", "stage": "Group Stage", "group": "Group B", "venue": "Lumen Field", "city": "Seattle, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 0.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 1.0, "b": 0.0}, {"pid": 9, "a": 1.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 0.0}, {"pid": 11, "a": 1.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 17, "date": "2026-06-24", "time": "6pm ET", "teamA": "Scotland", "teamB": "Brazil", "stage": "Group Stage", "group": "Group C", "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 1.0}, {"pid": 5, "a": 2.0, "b": 3.0}, {"pid": 6, "a": 1.0, "b": 3.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 0.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 3.0}, {"pid": 11, "a": 1.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 3.0}]}, {"match": 18, "date": "2026-06-24", "time": "6pm ET", "teamA": "Morocco", "teamB": "Haiti", "stage": "Group Stage", "group": "Group C", "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 3.0, "b": 0.0}, {"pid": 7, "a": 3.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 3.0, "b": 0.0}, {"pid": 11, "a": 3.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 0.0}]}, {"match": 5, "date": "2026-06-24", "time": "9pm ET", "teamA": "Czechia", "teamB": "Mexico", "stage": "Group Stage", "group": "Group A", "venue": "Estadio Azteca", "city": "Mexico City, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 3.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 0.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 6, "date": "2026-06-24", "time": "9pm ET", "teamA": "South Africa", "teamB": "South Korea", "stage": "Group Stage", "group": "Group A", "venue": "Estadio BBVA", "city": "Monterrey, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 1.0}, {"pid": 2, "a": 0.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 3.0}, {"pid": 5, "a": 3.0, "b": 2.0}, {"pid": 6, "a": 0.0, "b": 2.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 1.0, "b": 2.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 29, "date": "2026-06-25", "time": "4pm ET", "teamA": "Ecuador", "teamB": "Germany", "stage": "Group Stage", "group": "Group E", "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 2.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 1.0, "b": 2.0}, {"pid": 8, "a": 0.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 0.0, "b": 2.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 1.0, "b": 3.0}]}, {"match": 30, "date": "2026-06-25", "time": "4pm ET", "teamA": "Curacao", "teamB": "Ivory Coast", "stage": "Group Stage", "group": "Group E", "venue": "Lincoln Financial Field", "city": "Philadelphia, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 3.0}, {"pid": 2, "a": 0.0, "b": 0.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 0.0, "b": 0.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 35, "date": "2026-06-25", "time": "7pm ET", "teamA": "Japan", "teamB": "Sweden", "stage": "Group Stage", "group": "Group F", "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 1.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 1.0, "b": 0.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 36, "date": "2026-06-25", "time": "7pm ET", "teamA": "Tunisia", "teamB": "Netherlands", "stage": "Group Stage", "group": "Group F", "venue": "Arrowhead Stadium", "city": "Kansas City, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 0.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 1.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 2.0}, {"pid": 8, "a": 1.0, "b": 2.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 3.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 0.0, "b": 2.0}]}, {"match": 23, "date": "2026-06-25", "time": "10pm ET", "teamA": "Turkiye", "teamB": "USA", "stage": "Group Stage", "group": "Group D", "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 2.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 2.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 24, "date": "2026-06-25", "time": "10pm ET", "teamA": "Paraguay", "teamB": "Australia", "stage": "Group Stage", "group": "Group D", "venue": "Levi\u2019s Stadium", "city": "San Francisco Bay Area, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 2.0, "b": 2.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 1.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 53, "date": "2026-06-26", "time": "3pm ET", "teamA": "Norway", "teamB": "France", "stage": "Group Stage", "group": "Group I", "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 3.0}, {"pid": 2, "a": 0.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 3.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 54, "date": "2026-06-26", "time": "3pm ET", "teamA": "Senegal", "teamB": "Iraq", "stage": "Group Stage", "group": "Group I", "venue": "BMO Field", "city": "Toronto, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 2.0, "b": 2.0}, {"pid": 3, "a": 2.0, "b": 0.0}, {"pid": 4, "a": 1.0, "b": 0.0}, {"pid": 5, "a": 1.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 0.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 1.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 0.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 0.0}, {"pid": 13, "a": 2.0, "b": 1.0}]}, {"match": 47, "date": "2026-06-26", "time": "8pm ET", "teamA": "Cape Verde", "teamB": "Saudi Arabia", "stage": "Group Stage", "group": "Group H", "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 0.0, "b": 1.0}, {"pid": 7, "a": 0.0, "b": 1.0}, {"pid": 8, "a": 1.0, "b": 1.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 48, "date": "2026-06-26", "time": "8pm ET", "teamA": "Uruguay", "teamB": "Spain", "stage": "Group Stage", "group": "Group H", "venue": "Estadio Akron", "city": "Guadalajara, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 2.0}, {"pid": 2, "a": 2.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 3.0}, {"pid": 5, "a": 1.0, "b": 3.0}, {"pid": 6, "a": 1.0, "b": 2.0}, {"pid": 7, "a": 0.0, "b": 1.0}, {"pid": 8, "a": 1.0, "b": 2.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 2.0, "b": 3.0}, {"pid": 11, "a": 0.0, "b": 2.0}, {"pid": 13, "a": 1.0, "b": 3.0}]}, {"match": 41, "date": "2026-06-26", "time": "11pm ET", "teamA": "Egypt", "teamB": "Iran", "stage": "Group Stage", "group": "Group G", "venue": "Lumen Field", "city": "Seattle, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 1.0, "b": 0.0}, {"pid": 2, "a": 1.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 2.0}, {"pid": 5, "a": 0.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 2.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 3.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 42, "date": "2026-06-26", "time": "11pm ET", "teamA": "New Zealand", "teamB": "Belgium", "stage": "Group Stage", "group": "Group G", "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 3.0}, {"pid": 2, "a": 0.0, "b": 4.0}, {"pid": 3, "a": 1.0, "b": 3.0}, {"pid": 4, "a": 0.0, "b": 3.0}, {"pid": 5, "a": 2.0, "b": 2.0}, {"pid": 6, "a": 0.0, "b": 3.0}, {"pid": 7, "a": 0.0, "b": 3.0}, {"pid": 8, "a": 1.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 3.0, "b": 1.0}, {"pid": 11, "a": 0.0, "b": 4.0}, {"pid": 13, "a": 0.0, "b": 3.0}]}, {"match": 71, "date": "2026-06-27", "time": "5pm ET", "teamA": "Panama", "teamB": "England", "stage": "Group Stage", "group": "Group L", "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 3.0}, {"pid": 2, "a": 1.0, "b": 3.0}, {"pid": 3, "a": 1.0, "b": 2.0}, {"pid": 4, "a": 0.0, "b": 2.0}, {"pid": 5, "a": 0.0, "b": 1.0}, {"pid": 6, "a": 0.0, "b": 2.0}, {"pid": 7, "a": 0.0, "b": 3.0}, {"pid": 8, "a": 1.0, "b": 4.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 3.0}, {"pid": 11, "a": 4.0, "b": 0.0}, {"pid": 13, "a": 0.0, "b": 3.0}]}, {"match": 72, "date": "2026-06-27", "time": "5pm ET", "teamA": "Croatia", "teamB": "Ghana", "stage": "Group Stage", "group": "Group L", "venue": "Lincoln Financial Field", "city": "Philadelphia, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 2.0, "b": 1.0}, {"pid": 3, "a": 2.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 0.0}, {"pid": 5, "a": 2.0, "b": 0.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 2.0, "b": 0.0}, {"pid": 8, "a": 2.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 1.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 65, "date": "2026-06-27", "time": "7:30pm ET", "teamA": "Colombia", "teamB": "Portugal", "stage": "Group Stage", "group": "Group K", "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 2.0}, {"pid": 2, "a": 1.0, "b": 3.0}, {"pid": 3, "a": 2.0, "b": 2.0}, {"pid": 4, "a": 1.0, "b": 2.0}, {"pid": 5, "a": 2.0, "b": 1.0}, {"pid": 6, "a": 2.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 2.0, "b": 2.0}, {"pid": 9, "a": 3.0, "b": 1.0}, {"pid": 10, "a": 2.0, "b": 2.0}, {"pid": 11, "a": 2.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 2.0}]}, {"match": 66, "date": "2026-06-27", "time": "7:30pm ET", "teamA": "Democratic Republic of Congo", "teamB": "Uzbekistan", "stage": "Group Stage", "group": "Group K", "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 2.0, "b": 1.0}, {"pid": 2, "a": 1.0, "b": 1.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 1.0, "b": 1.0}, {"pid": 5, "a": 0.0, "b": 0.0}, {"pid": 6, "a": 1.0, "b": 1.0}, {"pid": 7, "a": 1.0, "b": 0.0}, {"pid": 8, "a": 1.0, "b": 2.0}, {"pid": 9, "a": 0.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 2.0}, {"pid": 11, "a": 1.0, "b": 1.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 59, "date": "2026-06-27", "time": "10pm ET", "teamA": "Algeria", "teamB": "Austria", "stage": "Group Stage", "group": "Group J", "venue": "Arrowhead Stadium", "city": "Kansas City, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 1.0}, {"pid": 2, "a": 0.0, "b": 2.0}, {"pid": 3, "a": 1.0, "b": 1.0}, {"pid": 4, "a": 2.0, "b": 2.0}, {"pid": 5, "a": 0.0, "b": 0.0}, {"pid": 6, "a": 1.0, "b": 0.0}, {"pid": 7, "a": 1.0, "b": 1.0}, {"pid": 8, "a": 0.0, "b": 0.0}, {"pid": 9, "a": 2.0, "b": 1.0}, {"pid": 10, "a": 1.0, "b": 1.0}, {"pid": 11, "a": 1.0, "b": 2.0}, {"pid": 13, "a": 1.0, "b": 1.0}]}, {"match": 60, "date": "2026-06-27", "time": "10pm ET", "teamA": "Jordan", "teamB": "Argentina", "stage": "Group Stage", "group": "Group J", "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": 0.0, "b": 3.0}, {"pid": 2, "a": 0.0, "b": 3.0}, {"pid": 3, "a": 0.0, "b": 3.0}, {"pid": 4, "a": 0.0, "b": 2.0}, {"pid": 5, "a": 1.0, "b": 6.0}, {"pid": 6, "a": 0.0, "b": 3.0}, {"pid": 7, "a": 0.0, "b": 4.0}, {"pid": 8, "a": 0.0, "b": 3.0}, {"pid": 9, "a": 1.0, "b": 2.0}, {"pid": 10, "a": 1.0, "b": 3.0}, {"pid": 11, "a": 0.0, "b": 3.0}, {"pid": 13, "a": 0.0, "b": 3.0}]}, {"match": 73, "date": "2026-06-28", "time": "3pm ET", "teamA": "Runner up Group A", "teamB": "Runner up Group B", "stage": "Round of 32", "group": null, "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 74, "date": "2026-06-29", "time": "1pm ET", "teamA": "Winner Group C", "teamB": "Runner up Group F", "stage": "Round of 32", "group": null, "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 75, "date": "2026-06-29", "time": "4:30pm ET", "teamA": "Winner Group E", "teamB": "3rd Group A/B/C/D/F", "stage": "Round of 32", "group": null, "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 76, "date": "2026-06-29", "time": "9pm ET", "teamA": "Winner Group F", "teamB": "Runner up Group C", "stage": "Round of 32", "group": null, "venue": "Estadio BBVA", "city": "Monterrey, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 77, "date": "2026-06-30", "time": "1pm ET", "teamA": "Runner up Group E", "teamB": "Runner up Group I", "stage": "Round of 32", "group": null, "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 78, "date": "2026-06-30", "time": "5pm ET", "teamA": "Winner Group I", "teamB": "3rd Group C/D/F/G/H", "stage": "Round of 32", "group": null, "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 79, "date": "2026-06-30", "time": "9pm ET", "teamA": "Winner Group A", "teamB": "3rd Group C/E/F/H/I", "stage": "Round of 32", "group": null, "venue": "Estadio Azteca", "city": "Mexico City, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 80, "date": "2026-07-01", "time": "12pm ET", "teamA": "Winner Group L", "teamB": "3rd Group E/H/I/J/K", "stage": "Round of 32", "group": null, "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 81, "date": "2026-07-01", "time": "4pm ET", "teamA": "Winner Group G", "teamB": "3rd Group A/E/H/I/J", "stage": "Round of 32", "group": null, "venue": "Lumen Field", "city": "Seattle, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 82, "date": "2026-07-01", "time": "8pm ET", "teamA": "Winner Group D", "teamB": "3rd Group B/E/F/I/J", "stage": "Round of 32", "group": null, "venue": "Levi\u2019s Stadium", "city": "San Francisco Bay Area, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 83, "date": "2026-07-02", "time": "3pm ET", "teamA": "Winner Group H", "teamB": "Runner up Group J", "stage": "Round of 32", "group": null, "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 84, "date": "2026-07-02", "time": "7pm ET", "teamA": "Runner up Group K", "teamB": "Runner up Group L", "stage": "Round of 32", "group": null, "venue": "BMO Field", "city": "Toronto, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 85, "date": "2026-07-02", "time": "11pm ET", "teamA": "Winner Group B", "teamB": "3rd Group E/F/G/I/J", "stage": "Round of 32", "group": null, "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 86, "date": "2026-07-03", "time": "2pm ET", "teamA": "Runner up Group D", "teamB": "Runner up Group G", "stage": "Round of 32", "group": null, "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 87, "date": "2026-07-03", "time": "6pm ET", "teamA": "Winner Group J", "teamB": "Runner up Group H", "stage": "Round of 32", "group": null, "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 88, "date": "2026-07-03", "time": "9:30pm ET", "teamA": "Winner Group K", "teamB": "3rd Group D/E/I/J/L", "stage": "Round of 32", "group": null, "venue": "Arrowhead Stadium", "city": "Kansas City, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 89, "date": "2026-07-04", "time": "1pm ET", "teamA": "Winner Match 73", "teamB": "Winner Match 75", "stage": "Round of 16", "group": null, "venue": "NRG Stadium", "city": "Houston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 90, "date": "2026-07-04", "time": "5pm ET", "teamA": "Winner Match 74", "teamB": "Winner Match 77", "stage": "Round of 16", "group": null, "venue": "Lincoln Financial Field", "city": "Philadelphia, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 91, "date": "2026-07-05", "time": "4pm ET", "teamA": "Winner Match 76", "teamB": "Winner Match 78", "stage": "Round of 16", "group": null, "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 92, "date": "2026-07-05", "time": "8pm ET", "teamA": "Winner Match 79", "teamB": "Winner Match 80", "stage": "Round of 16", "group": null, "venue": "Estadio Azteca", "city": "Mexico City, Mexico", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 93, "date": "2026-07-06", "time": "3pm ET", "teamA": "Winner Match 83", "teamB": "Winner Match 84", "stage": "Round of 16", "group": null, "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 94, "date": "2026-07-06", "time": "8pm ET", "teamA": "Winner Match 81", "teamB": "Winner Match 82", "stage": "Round of 16", "group": null, "venue": "Lumen Field", "city": "Seattle, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 95, "date": "2026-07-07", "time": "12pm ET", "teamA": "Winner Match 86", "teamB": "Winner Match 88", "stage": "Round of 16", "group": null, "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 96, "date": "2026-07-07", "time": "4pm ET", "teamA": "Winner Match 85", "teamB": "Winner Match 87", "stage": "Round of 16", "group": null, "venue": "BC Place", "city": "Vancouver, Canada", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 97, "date": "2026-07-09", "time": "4pm ET", "teamA": "Winner Match 89", "teamB": "Winner Match 90", "stage": "Quarterfinal", "group": null, "venue": "Gillette Stadium", "city": "Boston, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 98, "date": "2026-07-10", "time": "3pm ET", "teamA": "Winner Match 93", "teamB": "Winner Match 94", "stage": "Quarterfinal", "group": null, "venue": "SoFi Stadium", "city": "Los Angeles, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 99, "date": "2026-07-11", "time": "5pm ET", "teamA": "Winner Match 91", "teamB": "Winner Match 92", "stage": "Quarterfinal", "group": null, "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 100, "date": "2026-07-11", "time": "9pm ET", "teamA": "Winner Match 95", "teamB": "Winner Match 96", "stage": "Quarterfinal", "group": null, "venue": "Arrowhead Stadium", "city": "Kansas City, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 101, "date": "2026-07-14", "time": "3pm ET", "teamA": "Winner Match 97", "teamB": "Winner Match 98", "stage": "Semifinal", "group": null, "venue": "AT&T Stadium", "city": "Dallas, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 102, "date": "2026-07-15", "time": "3pm ET", "teamA": "Winner Match 99", "teamB": "Winner Match 100", "stage": "Semifinal", "group": null, "venue": "Mercedes-Benz Stadium", "city": "Atlanta, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 103, "date": "2026-07-18", "time": "5pm ET", "teamA": "Loser Match 101", "teamB": "Loser Match 102", "stage": "Third-place game", "group": null, "venue": "Hard Rock Stadium", "city": "Miami, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}, {"match": 104, "date": "2026-07-19", "time": "3pm ET", "teamA": "Winner Match 101", "teamB": "Winner Match 102", "stage": "Final", "group": null, "venue": "MetLife Stadium", "city": "New York/New Jersey, USA", "actualA": null, "actualB": null, "predictions": [{"pid": 1, "a": null, "b": null}, {"pid": 2, "a": null, "b": null}, {"pid": 3, "a": null, "b": null}, {"pid": 4, "a": null, "b": null}, {"pid": 5, "a": null, "b": null}, {"pid": 6, "a": null, "b": null}, {"pid": 7, "a": null, "b": null}, {"pid": 8, "a": null, "b": null}, {"pid": 9, "a": null, "b": null}, {"pid": 10, "a": null, "b": null}, {"pid": 11, "a": null, "b": null}, {"pid": 13, "a": null, "b": null}]}]};
+
+function calcMatchPoints(predA, predB, actA, actB, rules) {
+  if (predA === null || predA === '' || predB === null || predB === '' || actA === null || actA === '' || actB === null || actB === '') return null;
+  let pts = 0;
+  const signPred = Math.sign(predA - predB);
+  const signAct = Math.sign(actA - actB);
+  const outcomeCorrect = signPred === signAct;
+  const aCorrect = predA === actA;
+  const bCorrect = predB === actB;
+  if (outcomeCorrect) pts += rules.outcome;
+  if (aCorrect) pts += rules.teamAbonus;
+  if (bCorrect) pts += rules.teamBbonus;
+  if (aCorrect && bCorrect) pts += rules.exactBonus;
+  return pts;
+}
+
+function buildLeaderboard(data) {
+  const { participants, matches, rules } = data;
+  const rows = participants.map((p) => {
+    let exact = 0, correct = 0, bonusGoals = 0, played = 0, matchPoints = 0;
+    matches.forEach((m) => {
+      const pred = m.predictions.find((x) => x.pid === p.id);
+      const { actualA, actualB } = m;
+      if (pred && pred.a !== null && pred.b !== null && actualA !== null && actualB !== null) {
+        played++;
+        const aCorrect = pred.a === actualA;
+        const bCorrect = pred.b === actualB;
+        const outcomeCorrect = Math.sign(pred.a - pred.b) === Math.sign(actualA - actualB);
+        if (aCorrect && bCorrect) exact++;
+        else if (outcomeCorrect) correct++;
+        if (outcomeCorrect) matchPoints += rules.outcome;
+        if (aCorrect) { matchPoints += rules.teamAbonus; bonusGoals += rules.teamAbonus; }
+        if (bCorrect) { matchPoints += rules.teamBbonus; bonusGoals += rules.teamBbonus; }
+        if (aCorrect && bCorrect) { matchPoints += rules.exactBonus; bonusGoals += rules.exactBonus; }
+      }
+    });
+    let specialBonus = 0;
+    if (rules.champion_actual && p.champion && p.champion === rules.champion_actual) specialBonus += rules.champion_pts;
+    if (rules.runnerup_actual && p.runnerup && p.runnerup === rules.runnerup_actual) specialBonus += rules.runnerup_pts;
+    if (rules.goldenboot_actual && p.goldenboot && p.goldenboot === rules.goldenboot_actual) specialBonus += rules.goldenboot_pts;
+    const totalBonus = specialBonus;
+    const total = matchPoints + totalBonus;
+    return { ...p, exact, correct, played, matchPoints, totalBonus, total };
+  });
+  rows.sort((a, b) => b.total - a.total);
+  let rank = 1;
+  rows.forEach((r, i) => {
+    if (i > 0 && rows[i - 1].total === r.total) {
+      r.rank = rows[i - 1].rank;
+    } else {
+      r.rank = i + 1;
+    }
+  });
+  return rows;
+}
+
+const GROUP_MATCHES = {
+  'Group A': [1,2,3,4,5,6], 'Group B': [7,8,9,10,11,12], 'Group C': [13,14,15,16,17,18],
+  'Group D': [19,20,21,22,23,24], 'Group E': [25,26,27,28,29,30], 'Group F': [31,32,33,34,35,36],
+  'Group G': [37,38,39,40,41,42], 'Group H': [43,44,45,46,47,48], 'Group I': [49,50,51,52,53,54],
+  'Group J': [55,56,57,58,59,60], 'Group K': [61,62,63,64,65,66], 'Group L': [67,68,69,70,71,72],
+};
+
+const THIRD_SLOT_GROUPS = {
+  75: ['A','B','C','D','F'],
+  78: ['C','D','F','G','H'],
+  79: ['C','E','F','H','I'],
+  80: ['E','H','I','J','K'],
+  81: ['A','E','H','I','J'],
+  82: ['B','E','F','I','J'],
+  85: ['E','F','G','I','J'],
+  88: ['D','E','I','J','L'],
+};
+
+// FIFA WC 2026 rule: best 8 of 12 third-place teams advance
+// Assign the 8 qualifiers to the 8 slots based on which groups they came from
+// The assignment table below is based on FIFA's published bracket (48-team format)
+// slot matchNum -> which groups' 3rd placers can fill it, resolved by rank order
+function calcGroupStandings(groupName, allMatches, results) {
+  const matchNums = GROUP_MATCHES[groupName];
+  const teams = {};
+  allMatches.filter(m => matchNums.includes(m.match)).forEach(m => {
+    if (!teams[m.teamA]) teams[m.teamA] = {pts:0,gf:0,ga:0,gd:0,mp:0};
+    if (!teams[m.teamB]) teams[m.teamB] = {pts:0,gf:0,ga:0,gd:0,mp:0};
+    const r = results[m.match];
+    const aA = r && r.a !== '' && r.a !== null ? Number(r.a) : m.actualA;
+    const aB = r && r.b !== '' && r.b !== null ? Number(r.b) : m.actualB;
+    if (aA === null || aA === undefined || aB === null || aB === undefined) return;
+    teams[m.teamA].mp++; teams[m.teamB].mp++;
+    teams[m.teamA].gf += aA; teams[m.teamA].ga += aB; teams[m.teamA].gd += (aA-aB);
+    teams[m.teamB].gf += aB; teams[m.teamB].ga += aA; teams[m.teamB].gd += (aB-aA);
+    if (aA > aB) { teams[m.teamA].pts += 3; }
+    else if (aA < aB) { teams[m.teamB].pts += 3; }
+    else { teams[m.teamA].pts += 1; teams[m.teamB].pts += 1; }
+  });
+  return Object.entries(teams).map(([name, s]) => ({name, ...s}))
+    .sort((a,b) => b.pts-a.pts || b.gd-a.gd || b.gf-a.gf || a.name.localeCompare(b.name));
+}
+
+function getBest8ThirdPlace(allMatches, results) {
+  const thirds = [];
+  Object.keys(GROUP_MATCHES).forEach(grp => {
+    const standings = calcGroupStandings(grp, allMatches, results);
+    if (standings.length >= 3) {
+      const t = standings[2];
+      thirds.push({ ...t, group: grp.replace('Group ','') });
+    }
+  });
+  thirds.sort((a,b) => b.pts-a.pts || b.gd-a.gd || b.gf-a.gf || a.name.localeCompare(b.name));
+  return thirds.slice(0, 8);
+}
+
+// Assign best-8 third place teams to the 8 slots
+// FIFA rule: slot assignment depends on which groups the qualifiers came from
+// Simplified: assign by rank to slots ordered by match number
+function assign3rdToSlots(best8) {
+  const slotMatches = [75,78,79,80,81,82,85,88];
+  const qualified = best8.map(t => t.group);
+  const assigned = {};
+  // Try to assign each team to a slot that includes their group
+  const remaining = [...best8];
+  slotMatches.forEach(matchNum => {
+    const eligibleGroups = THIRD_SLOT_GROUPS[matchNum];
+    const idx = remaining.findIndex(t => eligibleGroups.includes(t.group));
+    if (idx !== -1) {
+      assigned[matchNum] = remaining[idx].name;
+      remaining.splice(idx, 1);
+    }
+  });
+  return assigned;
+}
+
+function App() {
+  const baseData = APPDATA;
+  const [tab, setTab] = React.useState('leaderboard');
+  const [stageFilter, setStageFilter] = React.useState('All');
+  const [search, setSearch] = React.useState('');
+  const [expandedMatch, setExpandedMatch] = React.useState(null);
+
+  const GROUPS = {
+    'Group A': ['Mexico','South Africa','South Korea','Czechia'],
+    'Group B': ['Canada','Bosnia and Herzegovina','Qatar','Switzerland'],
+    'Group C': ['Brazil','Haiti','Morocco','Scotland'],
+    'Group D': ['USA','Paraguay','Australia','Turkiye'],
+    'Group E': ['Germany','Ecuador','Ivory Coast','Curacao'],
+    'Group F': ['Netherlands','Japan','Sweden','Tunisia'],
+    'Group G': ['Belgium','Egypt','Iran','New Zealand'],
+    'Group H': ['Spain','Uruguay','Saudi Arabia','Cape Verde'],
+    'Group I': ['France','Norway','Senegal','Iraq'],
+    'Group J': ['Argentina','Algeria','Austria','Jordan'],
+    'Group K': ['Portugal','Colombia','Democratic Republic of Congo','Uzbekistan'],
+    'Group L': ['England','Croatia','Ghana','Panama'],
+  };
+
+  const [results, setResults] = React.useState(() => {
+    try { const s = localStorage.getItem('wc2026_results'); return s ? JSON.parse(s) : {}; } catch (e) { return {}; }
+  });
+  React.useEffect(() => { try { localStorage.setItem('wc2026_results', JSON.stringify(results)); } catch (e) {} }, [results]);
+
+  // bracket: { groupWinners: {A: team, ...}, groupRunners: {A: team, ...}, group3rds: {A: team, ...}, knockoutWinners: {73: team, ...} }
+  const [bracket, setBracket] = React.useState(() => {
+    try { const s = localStorage.getItem('wc2026_bracket'); return s ? JSON.parse(s) : { groupWinners: {}, groupRunners: {}, group3rds: {}, knockoutWinners: {} }; } catch (e) { return { groupWinners: {}, groupRunners: {}, group3rds: {}, knockoutWinners: {} }; }
+  });
+  React.useEffect(() => { try { localStorage.setItem('wc2026_bracket', JSON.stringify(bracket)); } catch (e) {} }, [bracket]);
+
+  const [awards, setAwards] = React.useState(() => {
+    try { const s = localStorage.getItem('wc2026_awards'); return s ? JSON.parse(s) : { champion: '', runnerup: '', goldenboot: '' }; } catch (e) { return { champion: '', runnerup: '', goldenboot: '' }; }
+  });
+  React.useEffect(() => { try { localStorage.setItem('wc2026_awards', JSON.stringify(awards)); } catch (e) {} }, [awards]);
+
+  const thirdPlaceAssignment = React.useMemo(() => {
+    const best8 = getBest8ThirdPlace(baseData.matches, results);
+    return assign3rdToSlots(best8);
+  }, [baseData.matches, results]);
+
+  // Resolve what team a placeholder like "Winner Group A" or "Winner Match 73" maps to
+  const resolveTeam = React.useCallback((name) => {
+    if (!name) return name;
+    const wg = name.match(/^Winner Group ([A-L])$/);
+    if (wg) return bracket.groupWinners[wg[1]] || name;
+    const rg = name.match(/^Runner up Group ([A-L])$/);
+    if (rg) return bracket.groupRunners[rg[1]] || name;
+    const wm = name.match(/^Winner Match (\d+)$/);
+    if (wm) return bracket.knockoutWinners[wm[1]] || name;
+    const lm = name.match(/^Loser Match (\d+)$/);
+    if (lm) return null;
+    if (name.startsWith('3rd Group')) {
+      // find which slot match this belongs to by matching the groups string
+      const slotEntry = Object.entries(THIRD_SLOT_GROUPS).find(([mn, grps]) => {
+        const slotStr = grps.join('/');
+        return name.includes(slotStr) || grps.every(g => name.includes(g)) || name === `3rd Group ${slotStr}`;
+      });
+      if (slotEntry) {
+        const matchNum = slotEntry[0];
+        return thirdPlaceAssignment[matchNum] || name;
+      }
+      return name;
+    }
+    return name;
+  }, [bracket, thirdPlaceAssignment]);
+
+  const data = React.useMemo(() => {
+    const matches = baseData.matches.map((m) => {
+      const r = results[m.match];
+      const actualA = (r && r.a !== '' && r.a !== null) ? Number(r.a) : m.actualA;
+      const actualB = (r && r.b !== '' && r.b !== null) ? Number(r.b) : m.actualB;
+      return { ...m, actualA, actualB, resolvedA: resolveTeam(m.teamA), resolvedB: resolveTeam(m.teamB) };
+    });
+    const rules = { ...baseData.rules, champion_actual: awards.champion || null, runnerup_actual: awards.runnerup || null, goldenboot_actual: awards.goldenboot || null };
+    return { ...baseData, matches, rules };
+  }, [baseData, results, awards, resolveTeam]);
+
+  const teamOptions = ["Algeria","Argentina","Australia","Austria","Belgium","Bosnia and Herzegovina","Brazil","Canada","Cape Verde","Colombia","Croatia","Curacao","Czechia","Democratic Republic of Congo","Ecuador","Egypt","England","France","Germany","Ghana","Haiti","Iran","Iraq","Ivory Coast","Japan","Jordan","Mexico","Morocco","Netherlands","New Zealand","Norway","Panama","Paraguay","Portugal","Qatar","Saudi Arabia","Scotland","Senegal","South Africa","South Korea","Spain","Sweden","Switzerland","Tunisia","Turkiye","USA","Uruguay","Uzbekistan"];
+
+  const goldenBootOptions = React.useMemo(() => {
+    const s = new Set();
+    baseData.participants.forEach((p) => { if (p.goldenboot) s.add(p.goldenboot); });
+    return Array.from(s).sort();
+  }, [baseData]);
+
+  const updateBracketGroup = (type, groupLetter, value) => {
+    setBracket(prev => ({ ...prev, [type]: { ...prev[type], [groupLetter]: value } }));
+  };
+  const updateKnockoutWinner = (matchNum, value) => {
+    setBracket(prev => ({ ...prev, knockoutWinners: { ...prev.knockoutWinners, [matchNum]: value } }));
+  };
+
+  // Get options for a knockout match slot (resolve the two teams)
+  const getKnockoutOptions = (teamAName, teamBName) => {
+    const a = resolveTeam(teamAName);
+    const b = resolveTeam(teamBName);
+    const opts = [];
+    if (a && !a.startsWith('Winner') && !a.startsWith('Runner') && !a.startsWith('3rd') && !a.startsWith('Loser')) opts.push(a);
+    if (b && !b.startsWith('Winner') && !b.startsWith('Runner') && !b.startsWith('3rd') && !b.startsWith('Loser')) opts.push(b);
+    return opts;
+  };
+
+  // Knockout stages data
+  const KNOCKOUT_MATCHES = {
+    'Round of 32': baseData.matches.filter(m => m.stage === 'Round of 32'),
+    'Round of 16': baseData.matches.filter(m => m.stage === 'Round of 16'),
+    'Quarterfinal': baseData.matches.filter(m => m.stage === 'Quarterfinal'),
+    'Semifinal': baseData.matches.filter(m => m.stage === 'Semifinal'),
+    'Final': baseData.matches.filter(m => m.stage === 'Final'),
+  };
+
+  const updateResult = (matchNum, field, value) => {
+    setResults((prev) => ({
+      ...prev,
+      [matchNum]: { ...(prev[matchNum] || {}), [field]: value },
+    }));
+  };
+
+  const clearResult = (matchNum) => {
+    setResults((prev) => {
+      const next = { ...prev };
+      delete next[matchNum];
+      return next;
+    });
+  };
+
+  const leaderboard = React.useMemo(() => buildLeaderboard(data), [data]);
+
+  const stages = React.useMemo(() => {
+    const s = new Set(data.matches.map((m) => m.stage));
+    return ['All', ...Array.from(s)];
+  }, [data]);
+
+  const filteredMatches = React.useMemo(() => {
+    return data.matches.filter((m) => {
+      if (stageFilter !== 'All' && m.stage !== stageFilter) return false;
+      if (search) {
+        const q = search.toLowerCase();
+        if (!m.teamA.toLowerCase().includes(q) && !m.teamB.toLowerCase().includes(q) && !(m.group || '').toLowerCase().includes(q)) return false;
+      }
+      return true;
+    });
+  }, [data, stageFilter, search]);
+
+  const medalColor = (rank) => {
+    if (rank === 1) return '#facc15';
+    if (rank === 2) return '#cbd5e1';
+    if (rank === 3) return '#fb923c';
+    return '#475569';
+  };
+
+  return (
+    <div style={{ fontFamily: 'system-ui, -apple-system, sans-serif', minHeight: '100vh', background: 'linear-gradient(180deg,#0f172a 0%,#1e293b 100%)', color: '#e2e8f0', padding: '16px' }}>
+      <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+        <header style={{ textAlign: 'center', marginBottom: '20px' }}>
+          <div style={{ fontSize: '32px', fontWeight: 800, letterSpacing: '0.5px' }}>🏆 World Cup 2026 Prediction Pool</div>
+          <div style={{ color: '#94a3b8', marginTop: '4px', fontSize: '14px' }}>Live leaderboard &amp; match-by-match scoring</div>
+          <div style={{ color: '#64748b', marginTop: '6px', fontSize: '11px' }}>Tap a match in "Matches" to enter actual scores — saved on this device/browser.</div>
+        </header>
+
+        <nav style={{ display: 'flex', gap: '8px', justifyContent: 'center', marginBottom: '20px', flexWrap: 'wrap' }}>
+          {[
+            { id: 'bracket', label: '🗂️ Bracket' },
+            { id: 'leaderboard', label: '🏅 Leaderboard' },
+            { id: 'matches', label: '⚽ Matches' },
+            { id: 'participants', label: '👥 Participants' },
+            { id: 'rules', label: '📜 Rules' },
+          ].map((t) => (
+            <button
+              key={t.id}
+              onClick={() => setTab(t.id)}
+              style={{
+                padding: '10px 18px',
+                borderRadius: '999px',
+                border: 'none',
+                cursor: 'pointer',
+                fontWeight: 600,
+                fontSize: '14px',
+                background: tab === t.id ? '#22c55e' : '#1e293b',
+                color: tab === t.id ? '#052e16' : '#cbd5e1',
+                boxShadow: tab === t.id ? '0 2px 10px rgba(34,197,94,0.4)' : 'none',
+                transition: 'all 0.15s',
+              }}
+            >
+              {t.label}
+            </button>
+          ))}
+        </nav>
+
+        {tab === 'bracket' && (
+          <div style={{ display: 'grid', gap: '16px' }}>
+            {/* Group Stage Results */}
+            <div style={{ background: '#1e293b', borderRadius: '14px', padding: '16px' }}>
+              <div style={{ fontWeight: 700, fontSize: '15px', marginBottom: '12px', color: '#4ade80' }}>📊 Group Stage — Set Winners & Runners-up</div>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: '10px' }}>
+                {Object.entries(GROUPS).map(([grp, teams]) => {
+                  const letter = grp.replace('Group ', '');
+                  return (
+                    <div key={grp} style={{ background: 'rgba(255,255,255,0.03)', borderRadius: '10px', padding: '10px 12px' }}>
+                      <div style={{ fontWeight: 600, fontSize: '13px', color: '#94a3b8', marginBottom: '8px' }}>{grp}</div>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                          <span style={{ fontSize: '11px', color: '#fbbf24', width: '60px' }}>🥇 Winner</span>
+                          <select value={bracket.groupWinners[letter] || ''} onChange={(e) => updateBracketGroup('groupWinners', letter, e.target.value)}
+                            style={{ flex: 1, background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '6px', padding: '4px 8px', fontSize: '12px' }}>
+                            <option value="">— pick —</option>
+                            {teams.map(t => <option key={t} value={t}>{t}</option>)}
+                          </select>
+                        </div>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                          <span style={{ fontSize: '11px', color: '#94a3b8', width: '60px' }}>🥈 Runner</span>
+                          <select value={bracket.groupRunners[letter] || ''} onChange={(e) => updateBracketGroup('groupRunners', letter, e.target.value)}
+                            style={{ flex: 1, background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '6px', padding: '4px 8px', fontSize: '12px' }}>
+                            <option value="">— pick —</option>
+                            {teams.filter(t => t !== bracket.groupWinners[letter]).map(t => <option key={t} value={t}>{t}</option>)}
+                          </select>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Best 8 Third Place */}
+            {(() => {
+              const best8 = getBest8ThirdPlace(baseData.matches, results);
+              const assigned = assign3rdToSlots(best8);
+              return best8.length > 0 ? (
+                <div style={{ background: '#1e293b', borderRadius: '14px', padding: '16px' }}>
+                  <div style={{ fontWeight: 700, fontSize: '15px', marginBottom: '4px', color: '#4ade80' }}>🥉 Best 8 Third-Place Qualifiers (Auto-calculated)</div>
+                  <div style={{ fontSize: '11px', color: '#64748b', marginBottom: '10px' }}>Ranked by points → goal difference → goals scored across all groups</div>
+                  <div style={{ overflowX: 'auto' }}>
+                    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px' }}>
+                      <thead>
+                        <tr style={{ borderBottom: '1px solid #334155', color: '#94a3b8', textAlign: 'left' }}>
+                          <th style={{ padding: '6px 8px' }}>Rank</th>
+                          <th style={{ padding: '6px 8px' }}>Team</th>
+                          <th style={{ padding: '6px 8px' }}>Group</th>
+                          <th style={{ padding: '6px 8px', textAlign: 'center' }}>Pts</th>
+                          <th style={{ padding: '6px 8px', textAlign: 'center' }}>GD</th>
+                          <th style={{ padding: '6px 8px', textAlign: 'center' }}>GF</th>
+                          <th style={{ padding: '6px 8px' }}>Assigned to</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {best8.map((t, i) => {
+                          const slotMatch = Object.entries(assigned).find(([mn, name]) => name === t.name);
+                          return (
+                            <tr key={t.name} style={{ borderBottom: '1px solid #273449' }}>
+                              <td style={{ padding: '6px 8px', color: '#fbbf24', fontWeight: 700 }}>{i+1}</td>
+                              <td style={{ padding: '6px 8px', fontWeight: 600 }}>{t.name}</td>
+                              <td style={{ padding: '6px 8px', color: '#94a3b8' }}>Group {t.group}</td>
+                              <td style={{ padding: '6px 8px', textAlign: 'center' }}>{t.pts}</td>
+                              <td style={{ padding: '6px 8px', textAlign: 'center' }}>{t.gd > 0 ? '+' : ''}{t.gd}</td>
+                              <td style={{ padding: '6px 8px', textAlign: 'center' }}>{t.gf}</td>
+                              <td style={{ padding: '6px 8px', color: '#4ade80', fontSize: '12px' }}>{slotMatch ? `Match #${slotMatch[0]}` : '—'}</td>
+                            </tr>
+                          );
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              ) : null;
+            })()}
+
+            {/* Knockout Stages */}
+            {['Round of 32','Round of 16','Quarterfinal','Semifinal','Final'].map(stage => (
+              <div key={stage} style={{ background: '#1e293b', borderRadius: '14px', padding: '16px' }}>
+                <div style={{ fontWeight: 700, fontSize: '15px', marginBottom: '12px', color: '#4ade80' }}>
+                  {stage === 'Round of 32' ? '⚽ Round of 32' : stage === 'Round of 16' ? '⚡ Round of 16' : stage === 'Quarterfinal' ? '🔥 Quarterfinals' : stage === 'Semifinal' ? '💥 Semifinals' : '🏆 Final'}
+                </div>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '8px' }}>
+                  {KNOCKOUT_MATCHES[stage].map(m => {
+                    const teamA = resolveTeam(m.teamA);
+                    const teamB = resolveTeam(m.teamB);
+                    const opts = getKnockoutOptions(m.teamA, m.teamB);
+                    const current = bracket.knockoutWinners[m.match] || '';
+                    return (
+                      <div key={m.match} style={{ background: 'rgba(255,255,255,0.03)', borderRadius: '8px', padding: '8px 10px' }}>
+                        <div style={{ fontSize: '11px', color: '#64748b', marginBottom: '4px' }}>Match #{m.match}</div>
+                        <div style={{ fontSize: '13px', marginBottom: '6px' }}>
+                          <span style={{ color: teamA && !teamA.startsWith('Winner') && !teamA.startsWith('Runner') && !teamA.startsWith('3rd') ? '#e2e8f0' : '#64748b' }}>{teamA || m.teamA}</span>
+                          <span style={{ color: '#475569', margin: '0 6px' }}>vs</span>
+                          <span style={{ color: teamB && !teamB.startsWith('Winner') && !teamB.startsWith('Runner') && !teamB.startsWith('3rd') ? '#e2e8f0' : '#64748b' }}>{teamB || m.teamB}</span>
+                        </div>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                          <span style={{ fontSize: '11px', color: '#94a3b8' }}>Winner:</span>
+                          <select value={current} onChange={(e) => updateKnockoutWinner(m.match, e.target.value)}
+                            style={{ flex: 1, background: '#0f172a', color: current ? '#4ade80' : '#e2e8f0', border: `1px solid ${current ? '#22c55e' : '#334155'}`, borderRadius: '6px', padding: '4px 8px', fontSize: '12px', fontWeight: current ? 700 : 400 }}>
+                            <option value="">— pick winner —</option>
+                            {opts.length > 0 ? opts.map(t => <option key={t} value={t}>{t}</option>) : <option disabled>Set group results first</option>}
+                          </select>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+
+            <div style={{ fontSize: '12px', color: '#64748b', textAlign: 'center' }}>
+              Set group winners first → Round of 32 dropdowns populate → work your way to the Final. The Leaderboard champion/runner-up dropdowns still control the bonus points.
+            </div>
+          </div>
+        )}
+
+        {tab === 'leaderboard' && (
+          <div style={{ background: '#1e293b', borderRadius: '14px', padding: '16px', boxShadow: '0 4px 20px rgba(0,0,0,0.3)' }}>
+            <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', alignItems: 'flex-end', marginBottom: '16px', padding: '12px', background: 'rgba(255,255,255,0.03)', borderRadius: '10px' }}>
+              <div>
+                <div style={{ fontSize: '11px', color: '#94a3b8', marginBottom: '4px' }}>🏆 Champion (+5 pts)</div>
+                <select value={awards.champion} onChange={(e) => setAwards((a) => ({ ...a, champion: e.target.value }))} style={{ background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '8px', padding: '6px 10px', fontSize: '13px' }}>
+                  <option value="">— Select —</option>
+                  {teamOptions.map((t) => <option key={t} value={t}>{t}</option>)}
+                </select>
+              </div>
+              <div>
+                <div style={{ fontSize: '11px', color: '#94a3b8', marginBottom: '4px' }}>🥈 Runner-up (+3 pts)</div>
+                <select value={awards.runnerup} onChange={(e) => setAwards((a) => ({ ...a, runnerup: e.target.value }))} style={{ background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '8px', padding: '6px 10px', fontSize: '13px' }}>
+                  <option value="">— Select —</option>
+                  {teamOptions.map((t) => <option key={t} value={t}>{t}</option>)}
+                </select>
+              </div>
+              <div>
+                <div style={{ fontSize: '11px', color: '#94a3b8', marginBottom: '4px' }}>👟 Golden Boot (+3 pts)</div>
+                <select value={awards.goldenboot} onChange={(e) => setAwards((a) => ({ ...a, goldenboot: e.target.value }))} style={{ background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '8px', padding: '6px 10px', fontSize: '13px' }}>
+                  <option value="">— Select —</option>
+                  {goldenBootOptions.map((g) => <option key={g} value={g}>{g}</option>)}
+                </select>
+              </div>
+            </div>
+            <div style={{ overflowX: 'auto' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '14px' }}>
+                <thead>
+                  <tr style={{ color: '#94a3b8', textAlign: 'left', borderBottom: '1px solid #334155' }}>
+                    <th style={{ padding: '10px 8px' }}>Rank</th>
+                    <th style={{ padding: '10px 8px' }}>Participant</th>
+                    <th style={{ padding: '10px 8px', textAlign: 'center' }}>Played</th>
+                    <th style={{ padding: '10px 8px', textAlign: 'center' }}>Exact</th>
+                    <th style={{ padding: '10px 8px', textAlign: 'center' }}>Correct</th>
+                    <th style={{ padding: '10px 8px', textAlign: 'center' }}>Match Pts</th>
+                    <th style={{ padding: '10px 8px', textAlign: 'center' }}>Bonus Pts</th>
+                    <th style={{ padding: '10px 8px', textAlign: 'center' }}>Total</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {leaderboard.map((r, idx) => (
+                    <tr key={r.id} style={{ borderBottom: '1px solid #273449', background: idx % 2 === 0 ? 'transparent' : 'rgba(255,255,255,0.02)' }}>
+                      <td style={{ padding: '10px 8px', fontWeight: 800, color: medalColor(r.rank) }}>
+                        {r.rank === 1 ? '🥇' : r.rank === 2 ? '🥈' : r.rank === 3 ? '🥉' : r.rank}
+                      </td>
+                      <td style={{ padding: '10px 8px', fontWeight: 600 }}>{r.name}</td>
+                      <td style={{ padding: '10px 8px', textAlign: 'center', color: '#94a3b8' }}>{r.played}</td>
+                      <td style={{ padding: '10px 8px', textAlign: 'center' }}>{r.exact}</td>
+                      <td style={{ padding: '10px 8px', textAlign: 'center' }}>{r.correct}</td>
+                      <td style={{ padding: '10px 8px', textAlign: 'center' }}>{r.matchPoints}</td>
+                      <td style={{ padding: '10px 8px', textAlign: 'center' }}>{r.totalBonus}</td>
+                      <td style={{ padding: '10px 8px', textAlign: 'center', fontWeight: 800, fontSize: '16px', color: '#4ade80' }}>{r.total}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <div style={{ marginTop: '12px', fontSize: '12px', color: '#64748b' }}>
+              Match Pts = 3×Correct Outcome + 1pt per correct team-goal (max 2) + 2pt bonus if score is exact (max 7/match) &nbsp;|&nbsp; Bonus Pts = champion/runner-up/golden boot bonus (once final results are entered)
+            </div>
+          </div>
+        )}
+
+        {tab === 'matches' && (
+          <div>
+            <div style={{ display: 'flex', gap: '10px', marginBottom: '14px', flexWrap: 'wrap' }}>
+              <select value={stageFilter} onChange={(e) => setStageFilter(e.target.value)} style={{ background: '#1e293b', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '8px', padding: '8px 12px', fontSize: '14px' }}>
+                {stages.map((s) => <option key={s} value={s}>{s}</option>)}
+              </select>
+              <input
+                placeholder="Search team or group..."
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                style={{ background: '#1e293b', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '8px', padding: '8px 12px', fontSize: '14px', flex: 1, minWidth: '180px' }}
+              />
+            </div>
+            <div style={{ display: 'grid', gap: '10px' }}>
+              {filteredMatches.map((m) => {
+                const hasResult = m.actualA !== null && m.actualB !== null;
+                const isOpen = expandedMatch === m.match;
+                return (
+                  <div key={m.match} style={{ background: '#1e293b', borderRadius: '12px', overflow: 'hidden', boxShadow: '0 2px 10px rgba(0,0,0,0.25)' }}>
+                    <div
+                      onClick={() => setExpandedMatch(isOpen ? null : m.match)}
+                      style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '12px 14px', cursor: 'pointer' }}
+                    >
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                        <div style={{ fontSize: '11px', color: '#64748b' }}>#{m.match} · {m.stage}{m.group ? ` · ${m.group}` : ''} · {m.date} {m.time}</div>
+                        <div style={{ fontWeight: 700, fontSize: '15px' }}>
+                          {m.teamA} <span style={{ color: '#64748b' }}>vs</span> {m.teamB}
+                        </div>
+                        <div style={{ fontSize: '11px', color: '#64748b' }}>{m.venue}, {m.city}</div>
+                      </div>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                        {hasResult ? (
+                          <div style={{ fontSize: '20px', fontWeight: 800, color: '#4ade80' }}>{m.actualA} - {m.actualB}</div>
+                        ) : (
+                          <div style={{ fontSize: '12px', color: '#fbbf24', background: 'rgba(251,191,36,0.12)', padding: '4px 10px', borderRadius: '999px' }}>Upcoming</div>
+                        )}
+                        <div style={{ color: '#64748b' }}>{isOpen ? '▲' : '▼'}</div>
+                      </div>
+                    </div>
+                    {isOpen && (
+                      <div style={{ padding: '0 14px 14px', overflowX: 'auto' }}>
+                        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px', padding: '8px 10px', background: 'rgba(255,255,255,0.03)', borderRadius: '8px', flexWrap: 'wrap' }} onClick={(e) => e.stopPropagation()}>
+                          <span style={{ fontSize: '12px', color: '#94a3b8' }}>Enter result: {m.teamA}</span>
+                          <input
+                            type="number"
+                            min="0"
+                            value={results[m.match]?.a ?? (m.actualA ?? '')}
+                            onChange={(e) => updateResult(m.match, 'a', e.target.value)}
+                            onClick={(e) => e.stopPropagation()}
+                            style={{ width: '48px', background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '6px', padding: '4px 6px', fontSize: '13px', textAlign: 'center' }}
+                          />
+                          <span style={{ fontSize: '12px', color: '#94a3b8' }}>{m.teamB}</span>
+                          <input
+                            type="number"
+                            min="0"
+                            value={results[m.match]?.b ?? (m.actualB ?? '')}
+                            onChange={(e) => updateResult(m.match, 'b', e.target.value)}
+                            onClick={(e) => e.stopPropagation()}
+                            style={{ width: '48px', background: '#0f172a', color: '#e2e8f0', border: '1px solid #334155', borderRadius: '6px', padding: '4px 6px', fontSize: '13px', textAlign: 'center' }}
+                          />
+                          {results[m.match] && (
+                            <button
+                              onClick={(e) => { e.stopPropagation(); clearResult(m.match); }}
+                              style={{ background: '#334155', color: '#e2e8f0', border: 'none', borderRadius: '6px', padding: '4px 10px', fontSize: '12px', cursor: 'pointer' }}
+                            >
+                              Clear
+                            </button>
+                          )}
+                        </div>
+                        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '13px' }}>
+                          <thead>
+                            <tr style={{ color: '#94a3b8', textAlign: 'left', borderBottom: '1px solid #334155' }}>
+                              <th style={{ padding: '6px 8px' }}>Participant</th>
+                              <th style={{ padding: '6px 8px', textAlign: 'center' }}>Prediction</th>
+                              <th style={{ padding: '6px 8px', textAlign: 'center' }}>Points</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {data.participants.map((p) => {
+                              const pred = m.predictions.find((x) => x.pid === p.id);
+                              const pts = hasResult ? calcMatchPoints(pred?.a ?? null, pred?.b ?? null, m.actualA, m.actualB, data.rules) : null;
+                              return (
+                                <tr key={p.id} style={{ borderBottom: '1px solid #273449' }}>
+                                  <td style={{ padding: '6px 8px' }}>{p.name}</td>
+                                  <td style={{ padding: '6px 8px', textAlign: 'center' }}>
+                                    {pred && pred.a !== null && pred.b !== null ? `${pred.a} - ${pred.b}` : '—'}
+                                  </td>
+                                  <td style={{ padding: '6px 8px', textAlign: 'center', fontWeight: 700, color: pts ? '#4ade80' : '#64748b' }}>
+                                    {pts === null ? '—' : pts}
+                                  </td>
+                                </tr>
+                              );
+                            })}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {tab === 'participants' && (
+          <div style={{ display: 'grid', gap: '12px', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))' }}>
+            {data.participants.map((p) => (
+              <div key={p.id} style={{ background: '#1e293b', borderRadius: '12px', padding: '14px', boxShadow: '0 2px 10px rgba(0,0,0,0.25)' }}>
+                <div style={{ fontWeight: 700, fontSize: '16px', marginBottom: '8px' }}>{p.name}</div>
+                <div style={{ fontSize: '13px', color: '#cbd5e1', display: 'grid', gap: '4px' }}>
+                  <div>🏆 Champion: <b>{p.champion}</b></div>
+                  <div>🥈 Runner-up: <b>{p.runnerup}</b></div>
+                  <div>👟 Golden Boot: <b>{p.goldenboot}</b></div>
+                  {p.notes && <div style={{ marginTop: '6px', color: '#94a3b8', fontStyle: 'italic' }}>"{p.notes}"</div>}
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
+
+        {tab === 'rules' && (
+          <div style={{ background: '#1e293b', borderRadius: '14px', padding: '20px', boxShadow: '0 4px 20px rgba(0,0,0,0.3)', display: 'grid', gap: '16px' }}>
+            <div>
+              <div style={{ fontWeight: 700, fontSize: '16px', marginBottom: '8px' }}>Match Scoring</div>
+              <ul style={{ margin: 0, paddingLeft: '20px', lineHeight: 1.8, fontSize: '14px' }}>
+                <li>Correct outcome (win/loss/draw): <b>{data.rules.outcome} pts</b></li>
+                <li>Team A goals predicted exactly: <b>+{data.rules.teamAbonus} pt</b></li>
+                <li>Team B goals predicted exactly: <b>+{data.rules.teamBbonus} pt</b></li>
+                <li>Both goals exact (exact score) — extra bonus: <b>+{data.rules.exactBonus} pts</b></li>
+                <li style={{ marginTop: '6px', color: '#94a3b8' }}>→ Exact score total: {data.rules.outcome} + {data.rules.teamAbonus} + {data.rules.teamBbonus} + {data.rules.exactBonus} = <b>{data.rules.outcome + data.rules.teamAbonus + data.rules.teamBbonus + data.rules.exactBonus} pts</b></li>
+              </ul>
+            </div>
+            <div>
+              <div style={{ fontWeight: 700, fontSize: '16px', marginBottom: '8px' }}>Bonus Picks</div>
+              <ul style={{ margin: 0, paddingLeft: '20px', lineHeight: 1.8, fontSize: '14px' }}>
+                <li>Correct Champion pick: <b>{data.rules.champion_pts} pts</b></li>
+                <li>Correct Runner-up pick: <b>{data.rules.runnerup_pts} pts</b></li>
+                <li>Correct Golden Boot / Top Scorer pick: <b>{data.rules.goldenboot_pts} pts</b></li>
+              </ul>
+              <div style={{ fontSize: '12px', color: '#64748b', marginTop: '8px' }}>
+                These bonus points apply once the tournament's final results are entered (currently pending).
+              </div>
+            </div>
+            <div style={{ fontSize: '12px', color: '#64748b' }}>
+              Total = Match Points + Bonus Points. Rankings update automatically as results are entered.
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
+</script>
+</body>
+</html>
